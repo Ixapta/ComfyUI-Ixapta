@@ -1,0 +1,8 @@
+# ComfyUI-Manager auto-installs these six Ixapta packages on 1-click install.
+# All six are optional at runtime; users wanting only a subset can install individual repos.
+git+https://github.com/Ixapta/gguf-gemm.git@v0.1.0
+git+https://github.com/Ixapta/causal-vae3d.git@v0.1.0
+git+https://github.com/Ixapta/hotswap-lora.git@v0.1.0
+git+https://github.com/Ixapta/blocksparse-attn3d.git@v0.1.0
+git+https://github.com/Ixapta/slabstream.git@v0.1.0
+git+https://github.com/Ixapta/fused-lora-bwd.git@v0.1.0

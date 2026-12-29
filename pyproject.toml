@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comfyui-ixapta"
+version = "0.1.0"
+description = "All-in-one ComfyUI custom-node meta-package for the Ixapta video & diffusion transformer acceleration suite"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ixapta" }]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Ixapta/ComfyUI-Ixapta"
+Repository = "https://github.com/Ixapta/ComfyUI-Ixapta"
+Issues = "https://github.com/Ixapta/ComfyUI-Ixapta/issues"
+
+[project.optional-dependencies]
+gguf = ["gguf-gemm>=0.1.0"]
+vae3d = ["causal-vae3d>=0.1.0"]
+multilora = ["hotswap-lora>=0.1.0"]
+attention = ["blocksparse-attn3d>=0.1.0"]
+slabstream = ["slabstream>=0.1.0"]
+lora-bwd = ["fused-lora-bwd>=0.1.0"]
+all = [
+    "gguf-gemm>=0.1.0",
+    "causal-vae3d>=0.1.0",
+    "hotswap-lora>=0.1.0",
+    "blocksparse-attn3d>=0.1.0",
+    "slabstream>=0.1.0",
+    "fused-lora-bwd>=0.1.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.comfy]
+PublisherId = "ixapta"
+DisplayName = "ComfyUI-Ixapta"
+Icon = "https://raw.githubusercontent.com/Ixapta/ComfyUI-Ixapta/main/assets/ixapta-logo-dark.svg"
+
+[tool.setuptools]
+packages = ["comfyui_ixapta"]
+package-dir = { "comfyui_ixapta" = "." }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
